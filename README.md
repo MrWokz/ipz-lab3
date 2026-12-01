@@ -12,7 +12,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab03_ControlFlow
+dotnet run
 ```
 
 ## Результат виконання
